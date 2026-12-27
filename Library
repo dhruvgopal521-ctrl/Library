@@ -1,0 +1,21 @@
+books = []
+while True:
+    book = input("Enter a book to add to your list (or type 'stop' to finish): ")
+    if book == "stop":
+        break
+    else:
+        books.append(book)
+
+def check_books():
+    print("Your books:", books)
+    for i in books:
+        print(i)
+
+    print("Total number of books:", len(books))
+
+    if len(books) > 3:
+        print("Sorry, you can only borrow 3 books at a time.")
+    else:
+        print("Happy reading!")
+
+check_books()
